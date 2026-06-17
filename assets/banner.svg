@@ -1,0 +1,30 @@
+<svg width="900" height="220" viewBox="0 0 900 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="data-platform-infra banner">
+  <rect width="900" height="220" rx="16" fill="#202733"/>
+  <rect x="0" y="0" width="6" height="220" rx="3" fill="#7b42bc"/>
+
+  <text x="48" y="88" font-family="Menlo, Consolas, monospace" font-size="40" font-weight="600" fill="#f5f4ef">data-platform-infra</text>
+  <text x="50" y="124" font-family="-apple-system, Segoe UI, sans-serif" font-size="18" fill="#9aa3b2">terraform modules + ci/cd for an aws data platform</text>
+
+  <g font-family="Menlo, Consolas, monospace" font-size="13">
+    <rect x="50" y="152" width="80" height="30" rx="15" fill="#7b42bc"/>
+    <text x="68" y="172" fill="#f0ecfa">s3 lake</text>
+
+    <rect x="142" y="152" width="70" height="30" rx="15" fill="#85b7eb"/>
+    <text x="160" y="172" fill="#0c3a63">glue</text>
+
+    <rect x="224" y="152" width="100" height="30" rx="15" fill="#f0997b"/>
+    <text x="242" y="172" fill="#5c2410">redshift</text>
+
+    <rect x="336" y="152" width="90" height="30" rx="15" fill="#5dcaa5"/>
+    <text x="354" y="172" fill="#0a3b2e">iam</text>
+  </g>
+
+  <g transform="translate(610, 44)">
+    <rect x="0" y="0" width="240" height="132" rx="8" fill="none" stroke="#3a4452" stroke-width="1.5"/>
+    <text x="16" y="26" font-family="Menlo, Consolas, monospace" font-size="11" fill="#6b7585">pull request</text>
+    <text x="16" y="48" font-family="Menlo, Consolas, monospace" font-size="12" fill="#85b7eb">> terraform plan</text>
+    <line x1="16" y1="62" x2="224" y2="62" stroke="#3a4452" stroke-width="1"/>
+    <text x="16" y="86" font-family="Menlo, Consolas, monospace" font-size="11" fill="#6b7585">merge to main</text>
+    <text x="16" y="108" font-family="Menlo, Consolas, monospace" font-size="12" fill="#5dcaa5">> terraform apply</text>
+  </g>
+</svg>
