@@ -1,0 +1,19 @@
+# terraform
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+crash.log
+
+# local config with real values
+backend.hcl
+terraform.tfvars
+*.auto.tfvars
+
+# plan output
+tfplan
+*.tfplan
+
+.DS_Store
+.idea/
+.vscode/

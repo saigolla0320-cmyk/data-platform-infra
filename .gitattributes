@@ -1,0 +1,3 @@
+*.tf linguist-language=HCL
+*.hcl linguist-language=HCL
+*.yml linguist-detectable=true
