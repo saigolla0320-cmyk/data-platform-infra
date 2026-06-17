@@ -1,0 +1,6 @@
+# copy to backend.hcl and fill in your state bucket.
+# backend.hcl is gitignored so each person/env points at their own state.
+bucket         = "my-terraform-state-bucket"
+region         = "us-east-1"
+dynamodb_table = "terraform-locks"
+encrypt        = true

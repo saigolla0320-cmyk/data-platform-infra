@@ -1,0 +1,3 @@
+# copy to terraform.tfvars (gitignored). password really comes from
+# TF_VAR_redshift_admin_password env var in CI, this is just for local plans.
+region = "us-east-1"
